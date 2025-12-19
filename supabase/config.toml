@@ -1,0 +1,4 @@
+project_id = "kgmewaietvdhfxtoibnq"
+
+[functions.create-phonepe-order]
+verify_jwt = false
